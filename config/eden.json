@@ -1,0 +1,38 @@
+{
+    "num_gpus": 0,
+    "batch_size": 4,
+    "lr": 0.0001,
+    "delta": 0.2,
+
+    "use_postnet": false,
+    "speaker": "ljs",
+    "n_channels": 512,
+
+    "text_encoder_layers": 6,
+    "text_encoder_dropout": 0.2,
+    "text_encoder_hidden": 384,
+
+    "decoder_dropout": 0.1,
+    "decoder_layers": 6,
+    "decoder_ksize": 5,
+    "decoder_dilation": [1, 1, 1, 1, 1, 1],
+    "decoder_hidden": 512,
+
+    "audio_encoder_layers": 3,
+    "audio_encoder_dilation": [1, 1, 1],
+    "audio_encoder_ksize": 5,
+    "audio_encoder_dropout": 0.1,
+
+    "duration_predictor_ksize": 3,
+    "duration_predictor_filter_zie": 256,
+    "duration_predictor_dropout": 0.5,
+
+    "pos_embed_scheme": "none",
+
+    "audio_vocab_size": 65536,
+    "text_vocab_size": 16384,
+    "guided_attention_loss_weight": 1.0,
+
+    "tts_max_audio_len": 1000,
+    "num_workers": 1
+}

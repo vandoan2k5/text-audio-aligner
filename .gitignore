@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Training artifacts
+checkpoints/
+bpe_tokenizer.model
+bpe_tokenizer.vocab
+
+# Large data
+data/

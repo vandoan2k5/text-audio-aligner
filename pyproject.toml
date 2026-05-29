@@ -1,0 +1,16 @@
+[project]
+name = "text-audio-aligner"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "datasets>=4.8.5",
+    "huggingface-hub>=1.17.0",
+    "librosa>=0.11.0",
+    "matplotlib>=3.10.9",
+    "neucodec>=0.0.5",
+    "torch>=2.12.0",
+    "tqdm>=4.67.3",
+    "wrapt>=2.2.1",
+]
